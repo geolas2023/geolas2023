@@ -68,6 +68,23 @@
 
 </details>
 
+<details>
+<summary><img src="assets/panneaux/s-cours-en.svg" width="96%" alt="Courses"></summary>
+
+<p align="center">
+  <a href="https://geolas2023.github.io/GEO1032/"><img src="assets/cartes/geo1032-en.svg" width="49%" alt="GEO1032"></a>
+  <a href="https://geolas2023.github.io/GEO7531/"><img src="assets/cartes/geo7531-en.svg" width="49%" alt="GEO7531"></a>
+</p>
+<p align="center">
+  <img src="assets/cartes/geo2093-en.svg" width="49%" alt="GEO2093">
+  <img src="assets/cartes/geo4091-en.svg" width="49%" alt="GEO4091">
+</p>
+<p align="center">
+  <img src="assets/cartes/geo7521-en.svg" width="49%" alt="GEO7521">
+</p>
+
+</details>
+
 <p align="center"><picture><img src="assets/panneaux/t-outils-en.svg" width="100%" alt="Tools"></picture></p>
 
 <p align="center"><picture><img src="assets/panneaux/outils-en.svg" width="100%" alt="Tools"></picture></p>
