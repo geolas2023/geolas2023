@@ -19,14 +19,18 @@
 
 <p align="center"><picture><img src="assets/panneaux/intro-fr.svg" width="100%" alt="Présentation"></picture></p>
 
-<p align="center"><picture><img src="assets/panneaux/t-vitrine-fr.svg" width="100%" alt="GeoLAS / CV"></picture></p>
+<details open>
+<summary><img src="assets/panneaux/s-vitrine-fr.svg" width="96%" alt="GeoLAS / CV"></summary>
 
 <p align="center">
   <a href="https://geolas2023.github.io/GEOLAS-Web-Page/"><img src="assets/cartes/geolas.svg" width="49%" alt="GeoLAS"></a>
   <a href="https://geolas2023.github.io/CV/"><img src="assets/cartes/cv.svg" width="49%" alt="CV"></a>
 </p>
 
-<p align="center"><picture><img src="assets/panneaux/t-mtl-fr.svg" width="100%" alt="Montréal"></picture></p>
+</details>
+
+<details>
+<summary><img src="assets/panneaux/s-mtl-fr.svg" width="96%" alt="Montréal"></summary>
 
 <p align="center">
   <img src="assets/cartes/vulnerabilite-mtl.svg" width="49%" alt="vulnerabilite-mtl">
@@ -37,8 +41,10 @@
   <a href="https://geolas2023.github.io/Projet-SMQ/"><img src="assets/cartes/smq.svg" width="49%" alt="smq"></a>
 </p>
 
+</details>
 
-<p align="center"><picture><img src="assets/panneaux/t-atlas-fr.svg" width="100%" alt="Atlas"></picture></p>
+<details>
+<summary><img src="assets/panneaux/s-atlas-fr.svg" width="96%" alt="Atlas"></summary>
 
 <p align="center">
   <a href="https://geolas2023.github.io/Atlas-Les-Canadiens-Fran-ais-de-l-Ouest/"><img src="assets/cartes/canadiens-francais-ouest.svg" width="49%" alt="canadiens-francais-ouest"></a>
@@ -59,6 +65,8 @@
 <p align="center">
   <a href="https://geolas2023.github.io/Atlas-Aubry/"><img src="assets/cartes/aubry.svg" width="49%" alt="aubry"></a>
 </p>
+
+</details>
 
 <p align="center"><picture><img src="assets/panneaux/t-outils-fr.svg" width="100%" alt="Outils"></picture></p>
 
