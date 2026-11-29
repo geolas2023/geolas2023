@@ -19,6 +19,13 @@
 
 <p align="center"><picture><img src="assets/panneaux/intro-en.svg" width="100%" alt="About me"></picture></p>
 
+<p align="center"><picture><img src="assets/panneaux/t-vitrine-en.svg" width="100%" alt="GeoLAS / CV"></picture></p>
+
+<p align="center">
+  <a href="https://geolas2023.github.io/GEOLAS-Web-Page/?lang=en"><img src="assets/cartes/geolas-en.svg" width="49%" alt="GeoLAS"></a>
+  <a href="https://geolas2023.github.io/CV/?lang=en"><img src="assets/cartes/cv-en.svg" width="49%" alt="CV"></a>
+</p>
+
 <p align="center"><picture><img src="assets/panneaux/t-mtl-en.svg" width="100%" alt="Montréal"></picture></p>
 
 <p align="center">
