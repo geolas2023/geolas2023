@@ -34,6 +34,7 @@
 </p>
 <p align="center">
   <a href="https://geolas2023.github.io/Projet_Geochimie_MTL/"><img src="assets/cartes/geochimie-mtl.svg" width="49%" alt="geochimie-mtl"></a>
+  <a href="https://geolas2023.github.io/Projet-SMQ/"><img src="assets/cartes/smq.svg" width="49%" alt="smq"></a>
 </p>
 
 
