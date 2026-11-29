@@ -22,11 +22,11 @@
 <p align="center"><picture><img src="assets/panneaux/t-mtl-en.svg" width="100%" alt="Montréal"></picture></p>
 
 <p align="center">
-  <a href="https://github.com/geolas2023/Vulnerabilite_MTL"><img src="assets/cartes/vulnerabilite-mtl-en.svg" width="49%" alt="vulnerabilite-mtl"></a>
-  <a href="https://github.com/geolas2023/PACES_CMM"><img src="assets/cartes/paces-cmm-en.svg" width="49%" alt="paces-cmm"></a>
+  <img src="assets/cartes/vulnerabilite-mtl-en.svg" width="49%" alt="vulnerabilite-mtl">
+  <a href="https://geolas2023.github.io/PACES_CMM/"><img src="assets/cartes/paces-cmm-en.svg" width="49%" alt="paces-cmm"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/geolas2023/Projet_Geochimie_MTL"><img src="assets/cartes/geochimie-mtl-en.svg" width="49%" alt="geochimie-mtl"></a>
+  <a href="https://geolas2023.github.io/Projet_Geochimie_MTL/"><img src="assets/cartes/geochimie-mtl-en.svg" width="49%" alt="geochimie-mtl"></a>
 </p>
 
 
