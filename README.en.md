@@ -19,6 +19,17 @@
 
 <p align="center"><picture><img src="assets/panneaux/intro-en.svg" width="100%" alt="About me"></picture></p>
 
+<p align="center"><picture><img src="assets/panneaux/t-mtl-en.svg" width="100%" alt="Montréal"></picture></p>
+
+<p align="center">
+  <a href="https://github.com/geolas2023/Vulnerabilite_MTL"><img src="assets/cartes/vulnerabilite-mtl-en.svg" width="49%" alt="vulnerabilite-mtl"></a>
+  <a href="https://github.com/geolas2023/PACES_CMM"><img src="assets/cartes/paces-cmm-en.svg" width="49%" alt="paces-cmm"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/geolas2023/Projet_Geochimie_MTL"><img src="assets/cartes/geochimie-mtl-en.svg" width="49%" alt="geochimie-mtl"></a>
+</p>
+
+
 <p align="center"><picture><img src="assets/panneaux/t-atlas-en.svg" width="100%" alt="Atlas"></picture></p>
 
 <p align="center">
@@ -39,17 +50,6 @@
 </p>
 <p align="center">
   <a href="https://geolas2023.github.io/Atlas-Aubry/"><img src="assets/cartes/aubry-en.svg" width="49%" alt="aubry"></a>
-</p>
-
-
-<p align="center"><picture><img src="assets/panneaux/t-mtl-en.svg" width="100%" alt="Montréal"></picture></p>
-
-<p align="center">
-  <a href="https://github.com/geolas2023/Vulnerabilite_MTL"><img src="assets/cartes/vulnerabilite-mtl-en.svg" width="49%" alt="vulnerabilite-mtl"></a>
-  <a href="https://github.com/geolas2023/PACES_CMM"><img src="assets/cartes/paces-cmm-en.svg" width="49%" alt="paces-cmm"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/geolas2023/Projet_Geochimie_MTL"><img src="assets/cartes/geochimie-mtl-en.svg" width="49%" alt="geochimie-mtl"></a>
 </p>
 
 <p align="center"><picture><img src="assets/panneaux/t-outils-en.svg" width="100%" alt="Tools"></picture></p>
