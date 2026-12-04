@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Géomatique et environnement — Montréal"><defs><style>.t{font-family:Georgia,'Times New Roman',serif}.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style></defs>
-<rect width="900" height="64" rx="10" fill="#10161d"/>
-<rect x=".5" y=".5" width="899" height="63" rx="10" fill="none" stroke="#2a3542"/>
-<text x="24" y="40" class="t" font-size="26" fill="#f3ead8">Géomatique et environnement — Montréal</text>
-<g transform="translate(876,0)"><text x="0" y="38" text-anchor="end" class="s" font-size="15" fill="#e0a458" letter-spacing=".4">▾ Afficher les 4 projets</text></g>
-<path d="M24 58 H876" stroke="#e0a458" stroke-opacity=".5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Géomatique et environnement — Montréal"><defs><style>.t{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-.02em}.s{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}</style></defs>
+<rect width="900" height="64" rx="10" fill="#004558"/>
+<rect x=".5" y=".5" width="899" height="63" rx="10" fill="none" stroke="#2c7085"/>
+<text x="24" y="40" class="t" font-size="26" fill="#ffffff">Géomatique et environnement — Montréal</text>
+<g transform="translate(876,0)"><text x="0" y="38" text-anchor="end" class="s" font-size="15" fill="#ffb59c" letter-spacing=".4">▾ Afficher les 4 projets</text></g>
+<path d="M24 58 H876" stroke="#f23500" stroke-opacity=".5"/></svg>

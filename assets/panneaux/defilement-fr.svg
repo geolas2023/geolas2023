@@ -25,13 +25,13 @@
 #l3{animation:o3 18.0s linear infinite}
 #k3{animation:c3 18.0s linear infinite}
 .blink{animation:b 1s step-end infinite}@keyframes b{50%{fill-opacity:0}}</style></defs>
-<rect x=".5" y=".5" width="899" height="63" rx="12" fill="#10161d" stroke="#2a3542"/>
+<rect x=".5" y=".5" width="899" height="63" rx="12" fill="#004558" stroke="#2c7085"/>
 <g><clipPath id="cp0"><rect id="r0" x="144" y="0" width="0" height="64"/></clipPath>
-<g id="l0" opacity="0"><text x="144" y="39" clip-path="url(#cp0)" class="m" font-size="20" fill="#e0a458">Cartographier l’Amérique française, fiche par fiche</text></g>
-<g class="blink"><rect id="k0" x="146" y="21" width="3" height="22" fill="#f3ead8" opacity="0"/></g><clipPath id="cp1"><rect id="r1" x="210" y="0" width="0" height="64"/></clipPath>
-<g id="l1" opacity="0"><text x="210" y="39" clip-path="url(#cp1)" class="m" font-size="20" fill="#e0a458">Webmapping · MapLibre · Python · GeoJSON</text></g>
-<g class="blink"><rect id="k1" x="212" y="21" width="3" height="22" fill="#f3ead8" opacity="0"/></g><clipPath id="cp2"><rect id="r2" x="234" y="0" width="0" height="64"/></clipPath>
-<g id="l2" opacity="0"><text x="234" y="39" clip-path="url(#cp2)" class="m" font-size="20" fill="#e0a458">Géologie du Quaternaire · modèles 3D</text></g>
-<g class="blink"><rect id="k2" x="236" y="21" width="3" height="22" fill="#f3ead8" opacity="0"/></g><clipPath id="cp3"><rect id="r3" x="198" y="0" width="0" height="64"/></clipPath>
-<g id="l3" opacity="0"><text x="198" y="39" clip-path="url(#cp3)" class="m" font-size="20" fill="#e0a458">Géomatique du risque et de l’environnement</text></g>
-<g class="blink"><rect id="k3" x="200" y="21" width="3" height="22" fill="#f3ead8" opacity="0"/></g></g></svg>
+<g id="l0" opacity="0"><text x="144" y="39" clip-path="url(#cp0)" class="m" font-size="20" fill="#ffb59c">Cartographier l’Amérique française, fiche par fiche</text></g>
+<g class="blink"><rect id="k0" x="146" y="21" width="3" height="22" fill="#ffffff" opacity="0"/></g><clipPath id="cp1"><rect id="r1" x="210" y="0" width="0" height="64"/></clipPath>
+<g id="l1" opacity="0"><text x="210" y="39" clip-path="url(#cp1)" class="m" font-size="20" fill="#ffb59c">Webmapping · MapLibre · Python · GeoJSON</text></g>
+<g class="blink"><rect id="k1" x="212" y="21" width="3" height="22" fill="#ffffff" opacity="0"/></g><clipPath id="cp2"><rect id="r2" x="234" y="0" width="0" height="64"/></clipPath>
+<g id="l2" opacity="0"><text x="234" y="39" clip-path="url(#cp2)" class="m" font-size="20" fill="#ffb59c">Géologie du Quaternaire · modèles 3D</text></g>
+<g class="blink"><rect id="k2" x="236" y="21" width="3" height="22" fill="#ffffff" opacity="0"/></g><clipPath id="cp3"><rect id="r3" x="198" y="0" width="0" height="64"/></clipPath>
+<g id="l3" opacity="0"><text x="198" y="39" clip-path="url(#cp3)" class="m" font-size="20" fill="#ffb59c">Géomatique du risque et de l’environnement</text></g>
+<g class="blink"><rect id="k3" x="200" y="21" width="3" height="22" fill="#ffffff" opacity="0"/></g></g></svg>

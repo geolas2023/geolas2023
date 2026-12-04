@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://geolas2023.github.io/Atlas-Les-Canadiens-Fran-ais-de-l-Ouest/"><img src="https://img.shields.io/badge/Atlas-of_French_America-E0A458?style=flat-square&logo=mapbox&logoColor=white" alt="Atlas"></a>
-  <a href="mailto:caron.olivier@uqam.ca"><img src="https://img.shields.io/badge/Email-caron.olivier%40uqam.ca-D14836?style=flat-square&logo=maildotru&logoColor=white" alt="caron.olivier@uqam.ca"></a>
-  <a href="https://storymaps.arcgis.com/stories/a08b025b4317402fb7db20d89150b25e"><img src="https://img.shields.io/badge/CV-StoryMap-2C7AC3?style=flat-square&logo=arcgis&logoColor=white" alt="StoryMap"></a>
-  <a href="https://geographie.uqam.ca/"><img src="https://img.shields.io/badge/UQAM-Geography-0079BE?style=flat-square" alt="UQAM"></a>
-  <a href="https://isgs.illinois.edu/"><img src="https://img.shields.io/badge/ISGS-Illinois-13294B?style=flat-square" alt="ISGS"></a>
+  <a href="https://geolas2023.github.io/Atlas-Les-Canadiens-Fran-ais-de-l-Ouest/"><img src="https://img.shields.io/badge/Atlas-of_French_America-F23500?style=flat-square&labelColor=004558&logo=mapbox&logoColor=white" alt="Atlas"></a>
+  <a href="mailto:caron.olivier@uqam.ca"><img src="https://img.shields.io/badge/Email-caron.olivier%40uqam.ca-F23500?style=flat-square&labelColor=004558&logo=maildotru&logoColor=white" alt="caron.olivier@uqam.ca"></a>
+  <a href="https://storymaps.arcgis.com/stories/a08b025b4317402fb7db20d89150b25e"><img src="https://img.shields.io/badge/CV-StoryMap-F23500?style=flat-square&labelColor=004558&logo=arcgis&logoColor=white" alt="StoryMap"></a>
+  <a href="https://geographie.uqam.ca/"><img src="https://img.shields.io/badge/UQAM-Geography-F23500?style=flat-square&labelColor=004558" alt="UQAM"></a>
+  <a href="https://isgs.illinois.edu/"><img src="https://img.shields.io/badge/ISGS-Illinois-F23500?style=flat-square&labelColor=004558" alt="ISGS"></a>
 </p>
 
 
@@ -92,11 +92,11 @@
 <p align="center"><picture><img src="assets/panneaux/t-activite-en.svg" width="100%" alt="Activity"></picture></p>
 
 <p align="center">
-  <picture><img src="https://streak-stats.demolab.com?user=geolas2023&theme=dark&background=10161D&ring=E0A458&fire=E0A458&currStreakLabel=E0A458&border=2A3542&locale=en" width="49%" alt="Contribution streak"></picture>
+  <picture><img src="https://streak-stats.demolab.com?user=geolas2023&theme=dark&background=004558&ring=F23500&fire=F23500&currStreakLabel=FFB59C&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=D5E2E4&dates=B3C5C7&stroke=2C7085&border=2C7085&locale=en" width="49%" alt="Contribution streak"></picture>
 </p>
 
 <p align="center">
-  <picture><img src="https://github-readme-activity-graph.vercel.app/graph?username=geolas2023&bg_color=10161D&color=C5CCD3&line=E0A458&point=F3EAD8&area=true&area_color=E0A458&hide_border=true&custom_title=Contributions%20(last%2030%20days)" width="100%" alt="Activity graph"></picture>
+  <picture><img src="https://github-readme-activity-graph.vercel.app/graph?username=geolas2023&bg_color=004558&color=D5E2E4&line=F23500&point=FFFFFF&area=true&area_color=F23500&hide_border=true&custom_title=Contributions%20(last%2030%20days)" width="100%" alt="Activity graph"></picture>
 </p>
 
 <p align="center"><picture><img src="https://raw.githubusercontent.com/geolas2023/geolas2023/output/serpent-sombre.svg" width="100%" alt="Contributions"></picture></p>
