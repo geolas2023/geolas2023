@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://geolas2023.github.io/Atlas-Les-Canadiens-Fran-ais-de-l-Ouest/"><img src="https://img.shields.io/badge/Atlas-de_l'Amérique_française-F23500?style=flat-square&labelColor=004558&logo=mapbox&logoColor=white" alt="Atlas"></a>
   <a href="mailto:caron.olivier@uqam.ca"><img src="https://img.shields.io/badge/Courriel-caron.olivier%40uqam.ca-F23500?style=flat-square&labelColor=004558&logo=maildotru&logoColor=white" alt="caron.olivier@uqam.ca"></a>
-  <a href="https://storymaps.arcgis.com/stories/a08b025b4317402fb7db20d89150b25e"><img src="https://img.shields.io/badge/CV-StoryMap-F23500?style=flat-square&labelColor=004558&logo=arcgis&logoColor=white" alt="StoryMap"></a>
+  <a href="https://geolas2023.github.io/CV/"><img src="https://img.shields.io/badge/CV-Portfolio-F23500?style=flat-square&labelColor=004558&logo=googlemaps&logoColor=white" alt="CV"></a>
   <a href="https://geographie.uqam.ca/"><img src="https://img.shields.io/badge/UQAM-Géographie-F23500?style=flat-square&labelColor=004558" alt="UQAM"></a>
   <a href="https://isgs.illinois.edu/"><img src="https://img.shields.io/badge/ISGS-Illinois-F23500?style=flat-square&labelColor=004558" alt="ISGS"></a>
 </p>
