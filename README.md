@@ -30,14 +30,17 @@
 </details>
 
 <details>
-<summary><img src="assets/panneaux/s-mtl-fr.svg" width="96%" alt="Montréal"></summary>
+<summary><img src="assets/panneaux/s-mtl-fr.svg" width="96%" alt="Géologie, environnement et géomatique"></summary>
 
 <p align="center">
   <img src="assets/cartes/vulnerabilite-mtl.svg" width="49%" alt="vulnerabilite-mtl">
   <a href="https://geolas2023.github.io/PACES_CMM/"><img src="assets/cartes/paces-cmm.svg" width="49%" alt="paces-cmm"></a>
 </p>
 <p align="center">
+  <a href="https://geolas2023.github.io/Projet_Estrie_Beauce/"><img src="assets/cartes/paces-estrie-beauce.svg" width="49%" alt="paces-estrie-beauce"></a>
   <a href="https://geolas2023.github.io/Projet_Geochimie_MTL/"><img src="assets/cartes/geochimie-mtl.svg" width="49%" alt="geochimie-mtl"></a>
+</p>
+<p align="center">
   <a href="https://geolas2023.github.io/Projet-SMQ/"><img src="assets/cartes/smq.svg" width="49%" alt="smq"></a>
 </p>
 
