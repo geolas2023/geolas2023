@@ -92,6 +92,10 @@
 
 <p align="center"><picture><img src="assets/panneaux/outils-fr.svg" width="100%" alt="Outils"></picture></p>
 
+<p align="center">
+  <a href="https://geolas2023.github.io/Diagramme_Circulaire_Caron/"><img src="assets/cartes/rosace.svg" width="49%" alt="rosace-diaclases"></a>
+</p>
+
 <p align="center"><picture><img src="assets/panneaux/t-activite-fr.svg" width="100%" alt="Activité"></picture></p>
 
 <p align="center">
