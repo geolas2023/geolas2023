@@ -88,13 +88,16 @@
 
 </details>
 
-<p align="center"><picture><img src="assets/panneaux/t-outils-en.svg" width="100%" alt="Tools"></picture></p>
-
-<p align="center"><picture><img src="assets/panneaux/outils-en.svg" width="100%" alt="Tools"></picture></p>
+<details open>
+<summary><img src="assets/panneaux/s-outils-en.svg" width="96%" alt="Tools"></summary>
 
 <p align="center">
   <a href="https://geolas2023.github.io/Diagramme_Circulaire_Caron/"><img src="assets/cartes/rosace-en.svg" width="49%" alt="rosace-diaclases"></a>
 </p>
+
+<p align="center"><picture><img src="assets/panneaux/outils-en.svg" width="100%" alt="Tools"></picture></p>
+
+</details>
 
 <p align="center"><picture><img src="assets/panneaux/t-activite-en.svg" width="100%" alt="Activity"></picture></p>
 
